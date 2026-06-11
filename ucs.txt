@@ -1,0 +1,164 @@
+UC01989
+1
+Montar, instalar e manter equipamentos informáticos	
+4,5
+UC02829
+2
+Instalar, configurar e parametrizar sistemas operativos	
+4,5
+UC01990
+3
+Instalar, configurar e atualizar software complementar aos sistemas operativos	
+2,25
+UC02817
+4
+Instalar e interligar redes	
+2,25
+UC00241
+5
+Configurar protocolos e serviços de rede	
+4,5
+UC00613
+6
+Gerir políticas de segurança em sistemas informáticos	
+2,25
+UC00602
+7
+Modelar bases de dados relacionais	
+2,25
+UC02830
+8
+Desenvolver uma base de dados com linguagem SQL	
+4,5
+UC02831
+9
+Desenvolver uma interface para a base de dados com uma linguagem de programação	
+4,5
+UC02832
+10
+Planear, instalar e configurar um sistema de gestão de conteúdos	
+4,5
+UC00245
+11
+Desenvolver algoritmos	
+2,25
+UC00606
+12
+Desenvolver programas em linguagem estruturada	
+4,5
+UC00607
+13
+Desenvolver programas complexos em linguagem de programação estruturada	
+4,5
+UC00608
+14
+Desenvolver programas em linguagem orientada a objetos	
+4,5
+UC02833
+15
+Conceber aplicações para a web na vertente frontend	
+4,5
+UC02834
+16
+Desenvolver programação para a web	
+4,5
+UC02835
+17
+Desenvolver aplicações para dispositivos móveis	
+4,5
+UC02836
+18
+Programar parâmetros de segurança no desenvolvimento de software	
+2,25
+UC02837
+19
+Desenvolver projetos de programação	
+4,5
+UC02823
+20
+Produzir relatórios e documentos técnicos	
+2,25
+UC00616
+21
+Implementar as normas de segurança e saúde no trabalho no setor de Informática	
+2,25
+UC00033
+1
+Comunicar e interagir em contexto profissional	
+4,5
+UC00034
+2
+Colaborar e trabalhar em equipa	
+4,5
+UC00599
+3
+Interagir em inglês nas atividades do setor da informática	
+4,5
+UC00627
+4
+Instalar e configurar servidores Web	
+2,25
+UC00664
+5
+Criar bases de dados NoSQL	
+2,25
+UC02838
+6
+Desenvolver aplicações com plataformas low code	
+2,25
+UC00669
+7
+Conceber programas em linguagem C/C++	
+4,5
+UC02839
+8
+Conceber programas complexos em linguagem C/C++	
+4,5
+UC00618
+9
+Criar aplicações em linguagem de programação Python	
+4,5
+UC00619
+10
+Desenvolver aplicações em linguagem JAVA	
+4,5
+UC00620
+11
+Desenvolver aplicações em C#	
+4,5
+UC00621
+12
+Criar aplicações em React	
+2,25
+UC02840
+13
+Criar aplicações em COBOL	
+2,25
+UC00622
+14
+Criar aplicações em HTML5	
+2,25
+UC02841
+15
+Programar videojogos	
+4,5
+UC02842
+16
+Programar artefactos tangíveis	
+2,25
+UC00623
+17
+Programar com sistemas de Inteligência Artificial	
+2,25
+UC00643
+18
+Programar com sistemas baseados na Internet das Coisas (IoT)	
+2,25
+UC00617
+19
+Utilizar serviços Git e GitHub	
+2,25
+UC02140
+20
+Editar imagens bitmap	
+2,25

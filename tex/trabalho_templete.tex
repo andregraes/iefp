@@ -1,0 +1,62 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{geometry}
+\geometry{left=2cm, right=2cm, top=2cm, bottom=2cm}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+
+% Para linhas horizontais coloridas (simular as do documento original)
+\newcommand{\toprulecolor}{\arrayrulecolor{black}\hline}
+\newcommand{\midrulecolor}{\arrayrulecolor{black}\hline}
+
+% ========== DEFINIÇÃO DE VARIÁVEIS ==========
+\newcommand{\Curso}{Técnico em Desenvolvimento de Software}
+\newcommand{\UcNome}{Implementar as normas de segurança e saúde no trabalho no setor de Informática}
+\newcommand{\CodigoUC}{UC01990}
+\newcommand{\CH}{25}
+\newcommand{\Inicio}{}
+\newcommand{\Fim}{}
+\newcommand{\Formando}{André Luís Graes}
+\newcommand{\Formador}{Redney Monteiro}
+% ==========================================
+\begin{document}
+	
+	\begin{center}
+		\begin{tabular}{|>{\raggedright\arraybackslash}p{0.47\textwidth}|>{\raggedright\arraybackslash}p{0.47\textwidth}|}
+			\hline
+			\multicolumn{2}{|c|}{\textbf{\Curso}} \\ \hline
+			\multicolumn{2}{|c|}{\textbf{\UcNome}} \\ \hline
+			\CodigoUC & Formador: \Formador\\ \hline
+			Formando: \Formando & Data: \today \\ \hline
+		\end{tabular}
+	\end{center}
+	
+	\vspace{1cm}
+	
+	\subsection*{O que achas que pode ter causado o problema do João?}
+	A falta de atualizações do sistema operativo deixou o computador vulnerável a falhas de segurança conhecidas. Muitos vírus e malware exploram exatamente essas brechas. O João provavelmente contraiu o vírus ao aceder a um site malicioso, abrir um anexo infetado ou clicar numa ligação suspeita. Como não tinha atualizações, o sistema não bloqueou a ameaça.
+	
+	\subsection*{Se tivesses no lugar do João, o que farias diferente?}
+	
+	\begin{itemize}
+		\item Manteria o Windows sempre atualizado.		
+		\item Ativaria a proteção do Windows Defender ou outro antivírus.		
+		\item Faria backups regulares.		
+		\item Evitaria clicar em links ou anexos duvidosos.		
+	\end{itemize}
+	
+	
+	\subsection*{Imagina que perdes todos os ficheiros do teu computador hoje. O que perdias?}
+	Trabalhos académicos, currículos, fotografias, músicas, projetos universitários e profissionais, passwords guardadas...
+	
+	\subsection*{Onde guardarias uma cópia de segurança para estar mesmo protegido?}
+	Uma estratégia conhecida combina vários locais (regra 3-2-1):
+	\begin{itemize}
+		\item Disco externo 
+		\item Serviço de nuvem (Google Drive, OneDrive, Dropbox...).
+		\item Pendrive
+	\end{itemize}
+	
+	
+\end{document}

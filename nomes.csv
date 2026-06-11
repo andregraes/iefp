@@ -1,0 +1,42 @@
+UCCode;UCName;CH;UCFormador
+UC01989;Montar, instalar e manter equipamentos informáticos;50;Carlos Silva
+UC02829;Instalar, configurar e parametrizar sistemas operativos;50;
+UC01990;Instalar, configurar e atualizar software complementar aos sistemas operativos;25;Redney Monteiro
+UC02817;Instalar e interligar redes;25;
+UC00241;Configurar protocolos e serviços de rede;50;
+UC00613;Gerir políticas de segurança em sistemas informáticos;25;Redney Monteiro
+UC00602;Modelar bases de dados relacionais;25;
+UC02830;Desenvolver uma base de dados com linguagem SQL;50;
+UC02831;Desenvolver uma interface para a base de dados com uma linguagem de programação;50;
+UC02832;Planear, instalar e configurar um sistema de gestão de conteúdos;50;
+UC00245;Desenvolver algoritmos;25;
+UC00606;Desenvolver programas em linguagem estruturada;50;
+UC00607;Desenvolver programas complexos em linguagem de programação estruturada;50;
+UC00608;Desenvolver programas em linguagem orientada a objetos;50;
+UC02833;Conceber aplicações para a web na vertente frontend;50;
+UC02834;Desenvolver programação para a web;50;
+UC02835;Desenvolver aplicações para dispositivos móveis;50;
+UC02836;Programar parâmetros de segurança no desenvolvimento de software;25;
+UC02837;Desenvolver projetos de programação;50;
+UC02823;Produzir relatórios e documentos técnicos;25;
+UC00616;Implementar as normas de segurança e saúde no trabalho no setor de Informática;25;Carla Coutinho
+UC00033;Comunicar e interagir em contexto profissional;50;
+UC00034;Colaborar e trabalhar em equipa;50;Arminda Cartas
+UC00599;Interagir em inglês nas atividades do setor da informática;50;Ana Neto
+UC00627;Instalar e configurar servidores Web;25;
+UC00664;Criar bases de dados NoSQL;25;
+UC02838;Desenvolver aplicações com plataformas low code;25;
+UC00669;Conceber programas em linguagem C/C++;50;
+UC02839;Conceber programas complexos em linguagem C/C++;50;
+UC00618;Criar aplicações em linguagem de programação Python;50;
+UC00619;Desenvolver aplicações em linguagem JAVA;50;
+UC00620;Desenvolver aplicações em C#;50;
+UC00621;Criar aplicações em React;25;
+UC02840;Criar aplicações em COBOL;25;
+UC00622;Criar aplicações em HTML5;25;
+UC02841;Programar videojogos;50;
+UC02842;Programar artefactos tangíveis;25;
+UC00623;Programar com sistemas de Inteligência Artificial;25;
+UC00643;Programar com sistemas baseados na Internet das Coisas (IoT);25;
+UC00617;Utilizar serviços Git e GitHub;25;
+UC02140;Editar imagens bitmap;25;
